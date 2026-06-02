@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+
+  font-family:
+    Inter,
+    system-ui,
+    sans-serif;
+
+  background: #f8fafc;
+
+  color: #0f172a;
+}
+
+:root {
+  --primary:
+    #2563eb;
+}
+
+.text-primary {
+  color:
+    var(--primary);
+}
+
+.bg-primary {
+  background:
+    var(--primary);
+}
+
+.border-primary {
+  border-color:
+    var(--primary);
+}

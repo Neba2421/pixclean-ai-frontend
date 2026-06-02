@@ -1,0 +1,8 @@
+{
+  "name": "PixClean AI",
+  "short_name": "PixClean",
+  "display": "standalone",
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb"
+}
