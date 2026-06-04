@@ -9,6 +9,9 @@ import {
   QueryClientProvider
 } from "@tanstack/react-query";
 
+import { SpeedInsights }
+  from "@vercel/speed-insights/react";
+
 import App
   from "./App";
 
@@ -37,6 +40,7 @@ ReactDOM.createRoot(
         }
       >
         <App />
+        <SpeedInsights />
       </QueryClientProvider>
     </AppErrorBoundary>
   </React.StrictMode>
